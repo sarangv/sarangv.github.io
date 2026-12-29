@@ -1,23 +1,93 @@
 <!DOCTYPE html>
-<html lang="em" dir = "ltr">
-  <head>
-    <meta charset = "utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
-    <title>Sarang Vadali's Portfolio </title>
-    <link rel = "icon" href = "Images/logo.png">
-    <link rel="stylesheet" type = "text/css" href = "main.css">
-  </head>
-  <body>
-      <div class="loading">
-        <div class="obj"></div>
-        <div class="obj"></div>
-        <div class="obj"></div>
-        <div class="obj"></div>
-        <div class="obj"></div>
-        <div class="obj"></div>
-        <div class="obj"></div>
-        <div class="obj"></div>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sarang Vadali | Software Engineer</title>
+  <meta name="description" content="Software engineer in San Francisco working on AI agents, search and large-scale data systems.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231b4f72'/><text x='16' y='22' font-size='15' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'>SV</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap top">
+    <a class="name" href="#">Sarang Vadali</a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>I build agents, search and the data systems behind them.</h1>
+      <p>Senior MTS at Salesforce in San Francisco. Outside work I ship small products, including a daily movie game for Telugu film fans.</p>
+      <p class="links">
+        <a href="https://github.com/sarangv">GitHub</a>
+        <a href="https://www.linkedin.com/in/sarang-vadali-277339177/">LinkedIn</a>
+        <a href="mailto:sarang.vadali@gmail.com">Email</a>
+      </p>
+      <div class="search">
+        <label for="q">Search my work</label>
+        <input id="q" type="search" placeholder="Try: ranking, Flink, agents, extraction" autocomplete="off">
+        <p id="status" aria-live="polite"></p>
       </div>
-    <script src = "java.js"></script>
-  </body>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="list">
+        <article class="item" data-tags="search fuzzy matching ranking games telugu nextjs node postgres data">
+          <div class="head"><h3><a href="https://telugu-movie-buff.space">Telugu Buff</a></h3><span>2022, 2026 to now</span></div>
+          <p>A live movie game site that turns public web data into daily trivia, Wordle and Krillion style puzzles for Indian films.</p>
+          <ul>
+            <li>Fuzzy search for typed answers: transliteration-aware normalization and edit distance, with ties ranked by popularity.</li>
+            <li>TMDB, Wikidata, Wikipedia, IMDb and YouTube data unified into 620+ films, 1.5K+ people and 3.8K songs.</li>
+          </ul>
+          <p class="tech">Next.js, Node, Postgres, GitHub Actions</p>
+        </article>
+        <article class="item" data-tags="llm vision extraction natural language venmo typescript react native claude">
+          <div class="head"><h3><a href="https://splitsnap.space">SplitSnap</a></h3><span>April 2026</span></div>
+          <p>A bill-splitting app that turns a receipt photo into per-person totals, with pre-filled Venmo requests.</p>
+          <ul>
+            <li>A vision model extracts items, tax and tip, and flags low-confidence reads.</li>
+            <li>Plain-English requests become item assignments that the user reviews.</li>
+          </ul>
+          <p class="tech">TypeScript, React Native (Expo), Claude API</p>
+        </article>
+        <article class="item" data-tags="search engine information retrieval inverted index tf-idf cosine ranking simhash python flask">
+          <div class="head"><h3>Information Retrieval System</h3><span>2020</span></div>
+          <p>A search engine that ranks 55K web pages for free-text queries, built by a team of three.</p>
+          <ul>
+            <li>Inverted index with HTML-field-weighted TF-IDF, cosine similarity, SimHash deduplication and byte-offset disk lookups.</li>
+          </ul>
+          <p class="tech">Python, Flask, NLTK</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience at Salesforce</h2>
+      <div class="list">
+        <article class="item" data-tags="agents mastra evals terraform slo alerting observability">
+          <div class="head"><h3>Monitoring Cloud Paved Path</h3><span>Aug 2026 to now</span></div>
+          <p>An agent that finds monitoring gaps across service teams and fixes them through pull requests, using eval-tested skills.</p>
+          <p class="tech">Senior MTS. Mastra, Terraform</p>
+        </article>
+        <article class="item" data-tags="alerts druid grafana kubernetes query latency events">
+          <div class="head"><h3>Monitoring Cloud Events</h3><span>2024 to 2026</span></div>
+          <p>Zero-configuration default alerts for production services, faster Apache Druid queries and a safer Grafana plugin.</p>
+          <p class="tech">MTS, then Senior MTS. Druid, Grafana, Kubernetes</p>
+        </article>
+        <article class="item" data-tags="streaming flink kafka pipeline telemetry distributed">
+          <div class="head"><h3>Monitoring Cloud Streaming</h3><span>2022 to 2024</span></div>
+          <p>Real-time pipelines moving telemetry from dozens of regions with exactly-once processing.</p>
+          <p class="tech">Associate MTS. Flink, Kafka</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">B.S. Computer Science, UC Irvine, 2022</footer>
+  <script src="search.js"></script>
+</body>
 </html>
