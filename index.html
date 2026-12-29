@@ -10,60 +10,58 @@
 </head>
 <body>
   <header class="top">
-    <a class="name" href="#">sarang<span>.</span></a>
+    <a class="name" href="#">Sarang Vadali</a>
     <nav>
       <a href="#favorites">Favorites</a>
       <a href="#work">Things I made</a>
       <a href="#play">Play</a>
       <a href="#hobbies">Off the clock</a>
       <a href="#hello">Say hi</a>
-      <button id="theme" type="button" aria-label="Switch light or dark mode">◐</button>
     </nav>
   </header>
 
   <main>
     <section class="bento">
       <div class="tile intro">
-        <p class="eyebrow">San Francisco, CA</p>
         <h1>Hi, I'm Sarang. I like building things that put a smile on someone's face.</h1>
       </div>
       <figure class="tile portrait"><img src="img/me.jpg" alt="Sarang smiling in a garden"></figure>
       <div class="tile now">
-        <p class="eyebrow"><i></i>Now</p>
+        <h3>Lately</h3>
         <ul>
           <li>Building monitoring agents at work</li>
           <li>Back on Telugu Buff after a long break</li>
         </ul>
       </div>
       <div class="tile clock">
-        <p class="eyebrow">My time</p>
+        <h3>My time</h3>
         <p class="time" id="time">--:--</p>
-        <p class="muted">Pacific</p>
+        <p class="muted">in San Francisco</p>
       </div>
       <div class="tile tools">
-        <p class="eyebrow">Toolbox</p>
-        <p class="chips"><span>Python</span><span>Java</span><span>TypeScript</span><span>Go</span><span>Flink</span><span>Kafka</span><span>Druid</span><span>Terraform</span><span>Next.js</span><span>Mastra</span></p>
+        <h3>What I work with</h3>
+        <p>Mostly Python, Java, TypeScript and Go. Flink, Kafka and Druid for data, Terraform for infrastructure, Next.js and Mastra when I'm building something new.</p>
       </div>
     </section>
 
     <section id="favorites">
-      <h2>Favorites and hot takes</h2>
+      <h2>Favorites</h2>
       <div class="favs">
         <div class="tile fav song">
-          <p class="eyebrow">On repeat</p>
+          <p class="label">On repeat</p>
           <img class="cover" src="https://i.scdn.co/image/ab67616d00001e024f0fd9dad63977146e685700" alt="Cover art for Madiba Riddim" width="200" height="290" onerror="this.outerHTML='<div class=&quot;cover noart&quot;>'+this.alt+'</div>'">
           <h3>Madiba Riddim</h3>
           <p class="muted">Drake</p>
           <iframe src="https://open.spotify.com/embed/track/76gUmNLXGQVOsGhfcshkFP" title="Madiba Riddim on Spotify" width="100%" height="80" loading="lazy" allow="autoplay; clipboard-write; encrypted-media"></iframe>
         </div>
         <div class="tile fav">
-          <p class="eyebrow">Best book of 2026</p>
+          <p class="label">Best book of 2026</p>
           <img class="cover" src="img/book.jpg" alt="Cover of Small Great Things" width="200" height="290" onerror="this.outerHTML='<div class=&quot;cover noart&quot;>'+this.alt+'</div>'">
           <h3>Small Great Things</h3>
           <p class="muted">Jodi Picoult</p>
         </div>
         <div class="tile fav">
-          <p class="eyebrow">Worst movie of 2026</p>
+          <p class="label">Worst movie of 2026</p>
           <img class="cover" src="https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg" alt="Poster for Avengers: Doomsday" width="200" height="290" onerror="this.outerHTML='<div class=&quot;cover noart&quot;>'+this.alt+'</div>'">
           <h3>Avengers: Doomsday</h3>
           <p class="muted">I said what I said.</p>
@@ -79,7 +77,7 @@
           <h3>Telugu Buff</h3>
           <p>Krillion, trivia and Wordle style games for Indian movie lovers, with daily puzzles. First launched in 2022 and recently revived.</p>
           <p class="muted">Next.js, Postgres, GitHub Actions</p>
-          <a class="go" href="https://telugu-movie-buff.space">Play today's puzzle →</a>
+          <a class="go" href="https://telugu-movie-buff.space">Play today's puzzle</a>
         </div>
       </article>
       <article class="project flip">
@@ -88,9 +86,9 @@
         </a>
         <div>
           <h3>SplitSnap</h3>
-          <p>Snap the receipt, tap who had what, and send the Venmo requests. No more dinner math.</p>
+          <p>Snap the receipt, tap who had what, and send the Venmo requests.</p>
           <p class="muted">React Native, TypeScript, Claude API</p>
-          <a class="go" href="https://splitsnap.space">Split a bill →</a>
+          <a class="go" href="https://splitsnap.space">Split a bill</a>
         </div>
       </article>
     </section>
@@ -125,10 +123,10 @@
     <section id="hobbies">
       <h2>Off the clock</h2>
       <div class="hobbies">
-        <div class="tile hobby"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="18" r="8"/><circle cx="16" cy="46" r="8"/><path d="M23 23 54 46M23 41 54 18"/></svg><h3>Cutting hair</h3><p>Clippers out, chair ready.</p></div>
-        <div class="tile hobby"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M8 32h48M32 8v48M15 15c11 9 11 25 0 34M49 15c-11 9-11 25 0 34"/></svg><h3>Basketball</h3><p>Always up for a run.</p></div>
-        <div class="tile hobby"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="48" height="48" rx="4"/><circle cx="14" cy="14" r="2"/><circle cx="50" cy="14" r="2"/><circle cx="14" cy="50" r="2"/><circle cx="50" cy="50" r="2"/><circle cx="32" cy="32" r="10"/><circle cx="32" cy="32" r="3"/></svg><h3>Carrom</h3><p>Lining up the striker.</p></div>
-        <div class="tile hobby"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="27" cy="26" r="18"/><path d="m39 39 16 16"/><circle cx="52" cy="14" r="5"/></svg><h3>Ping pong</h3><p>Best of three, then best of five.</p></div>
+        <div class="tile hobby"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="18" r="8"/><circle cx="16" cy="46" r="8"/><path d="M23 23 54 46M23 41 54 18"/></svg><h3>Cutting hair</h3></div>
+        <div class="tile hobby"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><path d="M8 32h48M32 8v48M15 15c11 9 11 25 0 34M49 15c-11 9-11 25 0 34"/></svg><h3>Basketball</h3></div>
+        <div class="tile hobby"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="48" height="48" rx="4"/><circle cx="14" cy="14" r="2"/><circle cx="50" cy="14" r="2"/><circle cx="14" cy="50" r="2"/><circle cx="50" cy="50" r="2"/><circle cx="32" cy="32" r="10"/><circle cx="32" cy="32" r="3"/></svg><h3>Carrom</h3></div>
+        <div class="tile hobby"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="27" cy="26" r="18"/><path d="m39 39 16 16"/><circle cx="52" cy="14" r="5"/></svg><h3>Ping pong</h3></div>
       </div>
     </section>
   </main>
