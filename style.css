@@ -44,9 +44,6 @@ h3 { font-size:24px; margin:0 0 6px; }
 .paper s { text-decoration:none; }
 .paper .total { border-top:1px dashed #999; font-weight:700; }
 .go { font-weight:700; text-decoration:none; }
-.more { border:1px dashed var(--line); border-radius:22px; padding:18px 22px; }
-.more h3 { font-size:17px; }
-.more p { margin:0; color:var(--muted); }
 .game { max-width:640px; }
 #clues { padding-left:20px; min-height:78px; }
 .choices { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
