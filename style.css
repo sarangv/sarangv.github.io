@@ -68,9 +68,12 @@ h3 { font-size:24px; margin:0 0 6px; }
 .hobby:hover svg { transform:rotate(-10deg) scale(1.1); }
 .hobby h3 { font-size:18px; margin:10px 0 2px; }
 .hobby p { margin:0; color:var(--muted); font-size:14px; }
+.favs { display:grid; grid-template-columns:2fr 1fr 1fr; gap:14px; }
+.song iframe { border:0; border-radius:12px; display:block; }
 footer { padding-bottom:60px; }
 .links a { margin-right:20px; font-weight:700; }
 @media (max-width:760px) {
+  .favs { grid-template-columns:1fr; }
   .bento { grid-template-columns:1fr 1fr; }
   .intro, .tools { grid-column:span 2; }
   .portrait, .now { grid-column:span 1; }
