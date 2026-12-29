@@ -13,15 +13,6 @@
   };
   clock(); setInterval(clock, 15000);
 
-  const zoom = document.getElementById('zoom');
-  for (const b of document.querySelectorAll('.gallery button')) b.onclick = () => {
-    const img = b.firstElementChild;
-    zoom.firstElementChild.src = img.src;
-    zoom.firstElementChild.alt = img.alt;
-    zoom.showModal();
-  };
-  zoom.onclick = () => zoom.close();
-
   // Clues go from hardest to easiest
   const films = [
     { name: 'Eega', clues: ['Released in 2012', 'Directed by S.S. Rajamouli', 'The hero spends most of it as a housefly'] },
