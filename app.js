@@ -26,7 +26,7 @@
     shown = 1; done = false;
     $('clues').textContent = ''; $('choices').textContent = ''; $('result').textContent = '';
     $('score').textContent = `Film ${round + 1} of ${films.length}. Points: ${points}`;
-    $('hint').disabled = false;
+    $('game-hint').disabled = false;
     addClue();
     const others = films.filter((_, i) => i !== round).sort(() => Math.random() - 0.5).slice(0, 3);
     for (const f of [films[round], ...others].sort(() => Math.random() - 0.5)) {
@@ -38,14 +38,14 @@
   }
   function guess(button, film) {
     if (done) return;
-    done = true; $('hint').disabled = true;
+    done = true; $('game-hint').disabled = true;
     const right = film === films[round];
     button.className = right ? 'right' : 'wrong';
     if (right) points += 4 - shown;
     $('result').textContent = right ? `Yes! +${4 - shown}` : `Not quite. It was ${films[round].name}.`;
     $('score').textContent = `Film ${round + 1} of ${films.length}. Points: ${points}`;
   }
-  $('hint').onclick = () => { if (shown < 3 && !done) { shown++; addClue(); $('hint').disabled = shown === 3; } };
-  $('next').onclick = () => { round = (round + 1) % films.length; if (round === 0) points = 0; start(); };
+  $('game-hint').onclick = () => { if (shown < 3 && !done) { shown++; addClue(); $('game-hint').disabled = shown === 3; } };
+  $('game-next').onclick = () => { round = (round + 1) % films.length; if (round === 0) points = 0; start(); };
   start();
 })();
