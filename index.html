@@ -3,91 +3,125 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sarang Vadali | Software Engineer</title>
-  <meta name="description" content="Software engineer in San Francisco working on AI agents, search and large-scale data systems.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231b4f72'/><text x='16' y='22' font-size='15' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'>SV</text></svg>">
+  <title>Sarang Vadali</title>
+  <meta name="description" content="Sarang Vadali: software engineer in San Francisco, maker of small products, fan of Telugu cinema and sunsets.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23f2793a'/><text x='16' y='21' font-size='14' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'>SV</text></svg>">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="wrap top">
-    <a class="name" href="#">Sarang Vadali</a>
+  <header class="top">
+    <a class="name" href="#">sarang<span>.</span></a>
     <nav>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
+      <a href="#work">Things I made</a>
+      <a href="#play">Play</a>
+      <a href="#photos">Photos</a>
+      <a href="#hello">Say hi</a>
+      <button id="theme" type="button" aria-label="Switch light or dark mode">◐</button>
     </nav>
   </header>
 
-  <main class="wrap">
-    <section class="hero">
-      <h1>I build agents, search and the data systems behind them.</h1>
-      <p>Senior MTS at Salesforce in San Francisco. Outside work I ship small products, including a daily movie game for Telugu film fans.</p>
-      <p class="links">
-        <a href="https://github.com/sarangv">GitHub</a>
-        <a href="https://www.linkedin.com/in/sarang-vadali-277339177/">LinkedIn</a>
-        <a href="mailto:sarang.vadali@gmail.com">Email</a>
-      </p>
-      <div class="search">
-        <label for="q">Search my work</label>
-        <input id="q" type="search" placeholder="Try: ranking, Flink, agents, extraction" autocomplete="off">
-        <p id="status" aria-live="polite"></p>
+  <main>
+    <section class="bento">
+      <div class="tile intro">
+        <p class="eyebrow">San Francisco, CA</p>
+        <h1>Hi, I'm Sarang. I like building things people actually use.</h1>
+        <p>Software engineer at Salesforce by day. Movie games and bill splitters on the side.</p>
+      </div>
+      <figure class="tile portrait"><img src="img/me.jpg" alt="Portrait of Sarang"></figure>
+      <div class="tile now">
+        <p class="eyebrow"><i></i>Now</p>
+        <ul>
+          <li>Building monitoring agents at work</li>
+          <li>Back on Telugu Buff after a long break</li>
+        </ul>
+      </div>
+      <div class="tile clock">
+        <p class="eyebrow">My time</p>
+        <p class="time" id="time">--:--</p>
+        <p class="muted">Pacific</p>
+      </div>
+      <div class="tile tools">
+        <p class="eyebrow">Toolbox</p>
+        <p class="chips"><span>Python</span><span>Java</span><span>TypeScript</span><span>Go</span><span>Flink</span><span>Kafka</span><span>Druid</span><span>Terraform</span><span>Next.js</span><span>Mastra</span></p>
       </div>
     </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="list">
-        <article class="item" data-tags="search fuzzy matching ranking games telugu nextjs node postgres data">
-          <div class="head"><h3><a href="https://telugu-movie-buff.space">Telugu Buff</a></h3><span>2022, 2026 to now</span></div>
-          <p>A live movie game site that turns public web data into daily trivia, Wordle and Krillion style puzzles for Indian films.</p>
-          <ul>
-            <li>Fuzzy search for typed answers: transliteration-aware normalization and edit distance, with ties ranked by popularity.</li>
-            <li>TMDB, Wikidata, Wikipedia, IMDb and YouTube data unified into 620+ films, 1.5K+ people and 3.8K songs.</li>
-          </ul>
-          <p class="tech">Next.js, Node, Postgres, GitHub Actions</p>
-        </article>
-        <article class="item" data-tags="llm vision extraction natural language venmo typescript react native claude">
-          <div class="head"><h3><a href="https://splitsnap.space">SplitSnap</a></h3><span>April 2026</span></div>
-          <p>A bill-splitting app that turns a receipt photo into per-person totals, with pre-filled Venmo requests.</p>
-          <ul>
-            <li>A vision model extracts items, tax and tip, and flags low-confidence reads.</li>
-            <li>Plain-English requests become item assignments that the user reviews.</li>
-          </ul>
-          <p class="tech">TypeScript, React Native (Expo), Claude API</p>
-        </article>
-        <article class="item" data-tags="search engine information retrieval inverted index tf-idf cosine ranking simhash python flask">
-          <div class="head"><h3>Information Retrieval System</h3><span>2020</span></div>
-          <p>A search engine that ranks 55K web pages for free-text queries, built by a team of three.</p>
-          <ul>
-            <li>Inverted index with HTML-field-weighted TF-IDF, cosine similarity, SimHash deduplication and byte-offset disk lookups.</li>
-          </ul>
-          <p class="tech">Python, Flask, NLTK</p>
-        </article>
+    <section id="work">
+      <h2>Things I made</h2>
+      <article class="project">
+        <a class="shot" href="https://telugu-movie-buff.space"><img src="img/telugu-buff.jpg" alt="Telugu Buff"></a>
+        <div>
+          <h3>Telugu Buff</h3>
+          <p>Daily movie puzzles for people who grew up on Telugu cinema. It started in 2022, took a nap, and is back.</p>
+          <p class="muted">Next.js, Postgres, GitHub Actions</p>
+          <a class="go" href="https://telugu-movie-buff.space">Play today's puzzle →</a>
+        </div>
+      </article>
+      <article class="project flip">
+        <a class="shot receipt" href="https://splitsnap.space" aria-label="SplitSnap">
+          <span class="paper"><b>DINNER FOR 4</b><em>Biryani <s>18.50</s></em><em>Garlic naan <s>4.00</s></em><em>Mango lassi <s>6.00</s></em><em>Tax and tip <s>8.10</s></em><em class="total">Your share <s>9.15</s></em></span>
+        </a>
+        <div>
+          <h3>SplitSnap</h3>
+          <p>Snap the receipt, tap who had what, and send the Venmo requests. No more dinner math.</p>
+          <p class="muted">React Native, TypeScript, Claude API</p>
+          <a class="go" href="https://splitsnap.space">Split a bill →</a>
+        </div>
+      </article>
+      <article class="more">
+        <h3>From the archive</h3>
+        <p>A search engine over 55K web pages, a Minesweeper solver, a C++ text editor and a Twitter bot. <a href="https://github.com/sarangv">GitHub →</a></p>
+      </article>
+    </section>
+
+    <section id="play">
+      <h2>Play: guess the Telugu film</h2>
+      <div class="tile game">
+        <p class="muted" id="score"></p>
+        <ol id="clues"></ol>
+        <div class="choices" id="choices"></div>
+        <p id="result" aria-live="polite"></p>
+        <div class="actions">
+          <button type="button" id="hint">Another clue</button>
+          <button type="button" id="next">Next film</button>
+        </div>
       </div>
     </section>
 
-    <section id="experience">
-      <h2>Experience at Salesforce</h2>
-      <div class="list">
-        <article class="item" data-tags="agents mastra evals terraform slo alerting observability">
-          <div class="head"><h3>Monitoring Cloud Paved Path</h3><span>Aug 2026 to now</span></div>
-          <p>An agent that finds monitoring gaps across service teams and fixes them through pull requests, using eval-tested skills.</p>
-          <p class="tech">Senior MTS. Mastra, Terraform</p>
-        </article>
-        <article class="item" data-tags="alerts druid grafana kubernetes query latency events">
-          <div class="head"><h3>Monitoring Cloud Events</h3><span>2024 to 2026</span></div>
-          <p>Zero-configuration default alerts for production services, faster Apache Druid queries and a safer Grafana plugin.</p>
-          <p class="tech">MTS, then Senior MTS. Druid, Grafana, Kubernetes</p>
-        </article>
-        <article class="item" data-tags="streaming flink kafka pipeline telemetry distributed">
-          <div class="head"><h3>Monitoring Cloud Streaming</h3><span>2022 to 2024</span></div>
-          <p>Real-time pipelines moving telemetry from dozens of regions with exactly-once processing.</p>
-          <p class="tech">Associate MTS. Flink, Kafka</p>
-        </article>
+    <section id="path">
+      <h2>So far</h2>
+      <ol class="timeline">
+        <li><time>2026</time><div><b>Monitoring Paved Path, Salesforce</b><span>Agents that fix monitoring gaps</span></div></li>
+        <li><time>2024</time><div><b>Monitoring Events, Salesforce</b><span>Default alerts and faster queries</span></div></li>
+        <li><time>2022</time><div><b>Monitoring Streaming, Salesforce</b><span>Real-time telemetry pipelines</span></div></li>
+        <li><time>2022</time><div><b>UC Irvine</b><span>B.S. Computer Science</span></div></li>
+        <li><time>2020</time><div><b>Salesforce intern, two summers</b><span>Also interned at Vagaro in 2019</span></div></li>
+        <li><time>2018</time><div><b>Robotics club, Dublin High</b><span>Where it started</span></div></li>
+      </ol>
+    </section>
+
+    <section id="photos">
+      <h2>Off the clock</h2>
+      <p class="muted">Sunsets, leaves and the odd trip.</p>
+      <div class="gallery">
+        <button type="button"><img src="img/sunset.jpg" alt="Orange sunset behind a silhouetted tree" loading="lazy"></button>
+        <button type="button"><img src="img/signal.jpg" alt="Pedestrian signal at dusk" loading="lazy"></button>
+        <button type="button"><img src="img/maple.jpg" alt="Maple leaves in evening light" loading="lazy"></button>
+        <button type="button"><img src="img/london.jpg" alt="Sarang by Tower Bridge in London" loading="lazy"></button>
       </div>
+      <dialog id="zoom"><img alt=""></dialog>
     </section>
   </main>
 
-  <footer class="wrap">B.S. Computer Science, UC Irvine, 2022</footer>
-  <script src="search.js"></script>
+  <footer id="hello">
+    <h2>Say hi</h2>
+    <p>Got a movie recommendation or a project idea?</p>
+    <p class="links">
+      <a href="mailto:sarang.vadali@gmail.com">Email</a>
+      <a href="https://github.com/sarangv">GitHub</a>
+      <a href="https://www.linkedin.com/in/sarang-vadali-277339177/">LinkedIn</a>
+    </p>
+  </footer>
+  <script src="app.js"></script>
 </body>
 </html>
